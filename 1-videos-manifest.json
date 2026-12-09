@@ -1,0 +1,1421 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-09T21:52+02:00",
+ "note": "Only real, verified assets get a url. Videos are generated in Gemini Notebook (NotebookLM) Video Overview; playback will be unlisted YouTube, Drive keeps the archive copy.",
+ "hosting": {
+  "playback": "youtube-unlisted",
+  "archive": "google-drive",
+  "studentLoginRequired": false
+ },
+ "counts": {
+  "lessons": 54,
+  "enReady": 1,
+  "enGenerating": 2
+ },
+ "lessons": [
+  {
+   "lessonId": "G01-U1-L01",
+   "titleAr": "أنظمة الحاسب",
+   "titleEn": "Computer systems",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "generating"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L02",
+   "titleAr": "أساسيات بايثون والتحكم في التدفق",
+   "titleEn": "Python basics and flow control",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L03",
+   "titleAr": "الدوال وتصحيح الأخطاء",
+   "titleEn": "Functions and debugging",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L04",
+   "titleAr": "مكتبات ووحدات بايثون",
+   "titleEn": "Python libraries and modules",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L05",
+   "titleAr": "لبنات البيانات الأساسية",
+   "titleEn": "Data building blocks",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L06",
+   "titleAr": "إدارة البيانات والمخاطر",
+   "titleEn": "Managing data and risks",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L07",
+   "titleAr": "أساسيات البرمجة كائنية التوجه",
+   "titleEn": "OOP fundamentals",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L08",
+   "titleAr": "مبادئ البرمجة كائنية التوجه",
+   "titleEn": "OOP principles",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U1-L09",
+   "titleAr": "تطوير المشروعات",
+   "titleEn": "Project development",
+   "grade": 1,
+   "unitCode": "G1-U1",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U2-L01",
+   "titleAr": "الاحتمالات والإحصاء",
+   "titleEn": "Probability and statistics",
+   "grade": 1,
+   "unitCode": "G1-U2",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U2-L02",
+   "titleAr": "أساسيات إكسل",
+   "titleEn": "Excel basics",
+   "grade": 1,
+   "unitCode": "G1-U2",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U2-L03",
+   "titleAr": "المنطق ونظرية المجموعات",
+   "titleEn": "Logic and set theory",
+   "grade": 1,
+   "unitCode": "G1-U2",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U2-L04",
+   "titleAr": "الجبر الخطي",
+   "titleEn": "Linear algebra",
+   "grade": 1,
+   "unitCode": "G1-U2",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U2-L05",
+   "titleAr": "التفاضل والتكامل للذكاء الاصطناعي",
+   "titleEn": "Calculus for AI",
+   "grade": 1,
+   "unitCode": "G1-U2",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U2-L06",
+   "titleAr": "الانحدار التدريجي",
+   "titleEn": "Gradient descent",
+   "grade": 1,
+   "unitCode": "G1-U2",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U3-L01",
+   "titleAr": "تصوير البيانات باستخدام إكسل",
+   "titleEn": "Excel visualization",
+   "grade": 1,
+   "unitCode": "G1-U3",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U3-L02",
+   "titleAr": "التصوير المتقدم للبيانات",
+   "titleEn": "Advanced visualization",
+   "grade": 1,
+   "unitCode": "G1-U3",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G01-U3-L03",
+   "titleAr": "سرد القصص بالبيانات باستخدام بايثون",
+   "titleEn": "Python data storytelling",
+   "grade": 1,
+   "unitCode": "G1-U3",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U4-L01",
+   "titleAr": "البرمجة النصية ببايثون",
+   "titleEn": "Python scripting",
+   "grade": 2,
+   "unitCode": "G2-U4",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "generating"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U4-L02",
+   "titleAr": "معالجة الملفات",
+   "titleEn": "File manipulation",
+   "grade": 2,
+   "unitCode": "G2-U4",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U4-L03",
+   "titleAr": "التعبيرات النمطية",
+   "titleEn": "Regular expressions",
+   "grade": 2,
+   "unitCode": "G2-U4",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U4-L04",
+   "titleAr": "المعالجة المسبقة للبيانات",
+   "titleEn": "Data preprocessing",
+   "grade": 2,
+   "unitCode": "G2-U4",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U4-L05",
+   "titleAr": "تقسيم البرامج والاستدعاء الذاتي والفرز",
+   "titleEn": "Modularization recursion sorting",
+   "grade": 2,
+   "unitCode": "G2-U4",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U4-L06",
+   "titleAr": "معالجة الأخطاء",
+   "titleEn": "Error handling",
+   "grade": 2,
+   "unitCode": "G2-U4",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U5-L01",
+   "titleAr": "نمذجة البيانات",
+   "titleEn": "Data modeling",
+   "grade": 2,
+   "unitCode": "G2-U5",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U5-L02",
+   "titleAr": "تطبيع قواعد البيانات",
+   "titleEn": "Normalization",
+   "grade": 2,
+   "unitCode": "G2-U5",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U5-L03",
+   "titleAr": "مخططات قواعد البيانات",
+   "titleEn": "Database schemas",
+   "grade": 2,
+   "unitCode": "G2-U5",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U5-L04",
+   "titleAr": "مفاتيح قواعد البيانات",
+   "titleEn": "Database keys",
+   "grade": 2,
+   "unitCode": "G2-U5",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U5-L05",
+   "titleAr": "التطبيع المتقدم",
+   "titleEn": "Advanced normalization",
+   "grade": 2,
+   "unitCode": "G2-U5",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U5-L06",
+   "titleAr": "لغة SQL عمليًا",
+   "titleEn": "Practical SQL",
+   "grade": 2,
+   "unitCode": "G2-U5",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U6-L01",
+   "titleAr": "التصميم المتقدم لقواعد البيانات",
+   "titleEn": "Advanced database design",
+   "grade": 2,
+   "unitCode": "G2-U6",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U6-L02",
+   "titleAr": "الفهارس وإلغاء التطبيع",
+   "titleEn": "Indexing and denormalization",
+   "grade": 2,
+   "unitCode": "G2-U6",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U6-L03",
+   "titleAr": "لغة SQL المتقدمة",
+   "titleEn": "Advanced SQL",
+   "grade": 2,
+   "unitCode": "G2-U6",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U6-L04",
+   "titleAr": "العروض والمشغلات",
+   "titleEn": "Views and triggers",
+   "grade": 2,
+   "unitCode": "G2-U6",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U6-L05",
+   "titleAr": "أمان قواعد البيانات",
+   "titleEn": "Database security",
+   "grade": 2,
+   "unitCode": "G2-U6",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G02-U6-L06",
+   "titleAr": "مراقبة وإدارة قواعد البيانات",
+   "titleEn": "Monitoring and management",
+   "grade": 2,
+   "unitCode": "G2-U6",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U7-L01",
+   "titleAr": "الإحصاء الوصفي والاستدلالي",
+   "titleEn": "Descriptive and inferential statistics",
+   "grade": 3,
+   "unitCode": "G3-U7",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": "7:33",
+     "poster": null,
+     "subtitles": null,
+     "status": "generated"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U7-L02",
+   "titleAr": "التوزيعات الاحتمالية",
+   "titleEn": "Probability distributions",
+   "grade": 3,
+   "unitCode": "G3-U7",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U7-L03",
+   "titleAr": "اختبار الفرضيات",
+   "titleEn": "Hypothesis testing",
+   "grade": 3,
+   "unitCode": "G3-U7",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U7-L04",
+   "titleAr": "تحليل التباين والارتباط والانحدار",
+   "titleEn": "ANOVA correlation regression",
+   "grade": 3,
+   "unitCode": "G3-U7",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U7-L05",
+   "titleAr": "الاختبارات اللامعلمية والتحليل متعدد المتغيرات والاستدلال البايزي",
+   "titleEn": "Nonparametric multivariate Bayesian",
+   "grade": 3,
+   "unitCode": "G3-U7",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U7-L06",
+   "titleAr": "دراسات حالة للتحليل الإحصائي",
+   "titleEn": "Statistical case studies",
+   "grade": 3,
+   "unitCode": "G3-U7",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U8-L01",
+   "titleAr": "مصادر البيانات",
+   "titleEn": "Data sourcing",
+   "grade": 3,
+   "unitCode": "G3-U8",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U8-L02",
+   "titleAr": "توسيم البيانات",
+   "titleEn": "Data annotation",
+   "grade": 3,
+   "unitCode": "G3-U8",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U8-L03",
+   "titleAr": "أدوات توسيم البيانات",
+   "titleEn": "Annotation tools",
+   "grade": 3,
+   "unitCode": "G3-U8",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U8-L04",
+   "titleAr": "جودة توسيم البيانات",
+   "titleEn": "Annotation quality",
+   "grade": 3,
+   "unitCode": "G3-U8",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U8-L05",
+   "titleAr": "تحويل البيانات واتساق الوسوم",
+   "titleEn": "Transformation and consistency",
+   "grade": 3,
+   "unitCode": "G3-U8",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U8-L06",
+   "titleAr": "مشروعات توسيم البيانات",
+   "titleEn": "Annotation projects",
+   "grade": 3,
+   "unitCode": "G3-U8",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U9-L01",
+   "titleAr": "مؤشرات أنظمة الذكاء الاصطناعي",
+   "titleEn": "AI system metrics",
+   "grade": 3,
+   "unitCode": "G3-U9",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U9-L02",
+   "titleAr": "أدوات مراقبة الأداء",
+   "titleEn": "Performance monitoring tools",
+   "grade": 3,
+   "unitCode": "G3-U9",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U9-L03",
+   "titleAr": "نشاط المستخدم وصحة قواعد البيانات",
+   "titleEn": "User activity and database health",
+   "grade": 3,
+   "unitCode": "G3-U9",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U9-L04",
+   "titleAr": "النسخ الاحتياطي والاستعادة والتحسين",
+   "titleEn": "Backup restoration and optimization",
+   "grade": 3,
+   "unitCode": "G3-U9",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U9-L05",
+   "titleAr": "تحديث الأنظمة والاختبار والتحقق",
+   "titleEn": "System updates testing verification",
+   "grade": 3,
+   "unitCode": "G3-U9",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  },
+  {
+   "lessonId": "G03-U9-L06",
+   "titleAr": "ملاحظات المستخدمين",
+   "titleEn": "User feedback",
+   "grade": 3,
+   "unitCode": "G3-U9",
+   "videos": {
+    "en": {
+     "url": null,
+     "provider": "youtube-unlisted",
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "pending"
+    },
+    "ar": {
+     "url": null,
+     "provider": null,
+     "duration": null,
+     "poster": null,
+     "subtitles": null,
+     "status": "dropped_by_owner"
+    }
+   },
+   "reviewStatus": "pending"
+  }
+ ]
+}

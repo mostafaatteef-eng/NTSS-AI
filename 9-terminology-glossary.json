@@ -1,0 +1,87 @@
+{
+ "generatedAt": "2026-12-09T21:41+02:00",
+ "scope": "seed glossary from Grade 3 Unit 1 Lesson 1 only; full 54-lesson glossary still to be built",
+ "entryCount": 10,
+ "entries": [
+  {
+   "termEn": "population",
+   "termAr": "المجتمع",
+   "definitionEn": "the entire group being studied",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "sample",
+   "termAr": "العينة",
+   "definitionEn": "a subset of the population selected for study",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "variable",
+   "termAr": "المتغير",
+   "definitionEn": "a characteristic that can take different values",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "data",
+   "termAr": "البيانات",
+   "definitionEn": "recorded values collected from observations",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "descriptive statistics",
+   "termAr": "الإحصاء الوصفي",
+   "definitionEn": "methods that summarize and describe the collected data",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "inferential statistics",
+   "termAr": "الإحصاء الاستدلالي",
+   "definitionEn": "methods that use a sample to draw conclusions about a population",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "statistic",
+   "termAr": "إحصاءة العينة",
+   "definitionEn": "a measure computed from sample data",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "parameter",
+   "termAr": "وسيط المجتمع",
+   "definitionEn": "a measure that describes the population",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "data collection",
+   "termAr": "جمع البيانات",
+   "definitionEn": "the process of gathering the values to be analysed",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  },
+  {
+   "termEn": "data preparation",
+   "termAr": "تجهيز البيانات",
+   "definitionEn": "cleaning and organising data before analysis",
+   "foundInLessonText": true,
+   "source": "U1 AI DATA Enginearing TERM1Y3 SB.pdf, Lesson 1 (pages 6-17)",
+   "validationStatus": "draft - extracted from curriculum text, not yet cross-checked against external references"
+  }
+ ]
+}

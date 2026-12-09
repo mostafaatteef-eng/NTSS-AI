@@ -61,4 +61,17 @@ const flash=document.createElement('details');flash.innerHTML='<summary>بطاق
 };
 if(location.hash.startsWith('#lesson/')){let id=Number(location.hash.split('/')[1]);if(all.some(x=>x.id===id))lesson(id)}
 })();
+</script><script>
+(function(){
+const previousLesson=lesson, previousAnswer=answerLesson, previousProgress=myProgress, previousAward=awardLab, previousRelated=openRelated;
+let activeLabLesson=null;
+const mastered=id=>state.done.includes(id)&&state.extraPassed?.[id]===true&&state.labEvidence?.[id]===true;
+function refresh(id){let el=document.querySelector('#mastery-status');if(!el)return;el.textContent='الاختبار الأساسي: '+(state.done.includes(id)?'✓':'○')+' | التحقق الإضافي: '+(state.extraPassed?.[id]?'✓':'○')+' | تجربة المعمل: '+(state.labEvidence?.[id]?'✓':'○')+' | '+(mastered(id)?'استوفيت معايير التدريب الذاتي':'تابع التدريب');}
+openRelated=function(labId){activeLabLesson=state.last;previousRelated(labId)};
+awardLab=function(labId){previousAward(labId);let id=activeLabLesson;if(Number.isInteger(id)&&DETAILS[id]?.lab===labId){state.labEvidence=state.labEvidence||{};state.labEvidence[id]=true;save();}};
+answerLesson=function(b,id){previousAnswer(b,id);refresh(id)};
+lesson=function(id){activeLabLesson=null;previousLesson(id);const article=document.querySelector('.lesson-main');if(!article)return;const panels=article.querySelectorAll(':scope > section');const status=document.createElement('div');status.className='notice';status.id='mastery-status';status.setAttribute('aria-live','polite');article.prepend(status);refresh(id);panels[2].addEventListener('click',()=>refresh(id));};
+myProgress=function(){previousProgress();const card=document.createElement('section');card.className='card';card.style.marginTop='16px';let count=all.filter(x=>mastered(x.id)).length;card.innerHTML='<h2>معايير التدريب الذاتي</h2><p>'+count+' / '+all.length+' جلسة استوفت الاختبارين وتجربة المعمل.</p><p class="muted">هذا مؤشر للتدريب الذاتي وليس شهادة إتقان أو درجة رسمية.</p>'+progress(count,all.length);document.querySelector('#app').append(card)};
+if(location.hash.startsWith('#lesson/')){let id=Number(location.hash.split('/')[1]);if(all.some(x=>x.id===id))lesson(id)}
+})();
 </script></body></html>

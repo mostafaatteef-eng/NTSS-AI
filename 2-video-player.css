@@ -1,0 +1,107 @@
+/* NTSS AI Academy - lesson video player styles */
+.ntss-video {
+  --ntss-teal: #1CA29A;
+  --ntss-gold: #FFD700;
+  --ntss-cream: #FFEAAF;
+  --ntss-sand: #CBC0A3;
+  position: relative;
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  font-family: inherit;
+}
+
+.ntss-video__poster {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0f1c1b;
+  cursor: pointer;
+  line-height: 0;
+  aspect-ratio: 16 / 9;
+}
+
+.ntss-video__poster:focus-visible {
+  outline: 3px solid var(--ntss-gold);
+  outline-offset: 3px;
+}
+
+.ntss-video__thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.ntss-video__poster:hover .ntss-video__thumb {
+  transform: scale(1.03);
+}
+
+.ntss-video__play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(28, 162, 154, 0.92);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+}
+
+.ntss-video__play::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-38%, -50%);
+  border-style: solid;
+  border-width: 13px 0 13px 21px;
+  border-color: transparent transparent transparent var(--ntss-cream);
+}
+
+.ntss-video__duration {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.ntss-video__frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 14px;
+  background: #000;
+}
+
+.ntss-video__caption {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+
+.ntss-video__pending {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border-radius: 12px;
+  border: 1px dashed var(--ntss-sand);
+  background: var(--ntss-cream);
+  color: #3d3d3d;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 520px) {
+  .ntss-video__play { width: 54px; height: 54px; }
+  .ntss-video__play::after { border-width: 10px 0 10px 16px; }
+}

@@ -80,8 +80,8 @@ const EXPLANATION_VISUALS = {
         axisLabel: { en: "Marks out of 100", ar: "الدرجات من ١٠٠" }
       },
       note: {
-        en: "Three bars clear the pass line and two do not. Sort the table by mark and the bars move with their students, but the pattern stays the same.",
-        ar: "ثلاث أعمدة فوق حد النجاح واتنين تحته. لو رتبت الجدول حسب الدرجة، الأعمدة هتتحرك مع طلابها، لكن النمط نفسه مش هيتغير."
+        en: "Three bars clear the pass line and two do not. The tallest bar is Omar at 91, the shortest is Sara at 48.",
+        ar: "ثلاث أعمدة فوق حد النجاح واتنين تحته. أطول عمود لعمر بـ٩١، وأقصر عمود لسارة بـ٤٨."
       }
     }
   }

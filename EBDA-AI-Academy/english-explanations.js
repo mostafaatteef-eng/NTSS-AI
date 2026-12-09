@@ -44,7 +44,7 @@ const ENGLISH_EXPLANATIONS = {
       "Sort the table by mark and the columns move with their students; the shape of the data does not change.",
       "A chart that ignores the axis start or the row order can suggest a pattern the numbers do not contain."
     ],
-    remember: "The question picks the chart: columns to compare, a line for change over time, a pie for parts of a whole. Always label the axes.",
+    remember: "Label both axes and name the units, so a reader can tell a real difference from a stretched one.",
     think: "Two students charted the same marks. One vertical axis starts at 0 and the other starts at 60, so the second chart makes a small gap look huge. Which chart tells the truth about the data, and why?",
     thinkAnswer: "The one starting at 0. Cutting the axis stretches every difference, so a small gap looks large and the reader sees a change the data does not support."
   },

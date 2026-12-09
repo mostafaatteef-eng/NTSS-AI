@@ -25,7 +25,7 @@ const list=(x,fn)=>Array.isArray(x)?[...new Set(x.filter(fn))]:[];
 const map=(x,fn)=>Object.fromEntries(Object.entries(x&&typeof x==='object'&&!Array.isArray(x)?x:{}).filter(([k,v])=>/^\\d+$/.test(k)&&id(Number(k))&&fn(v)));
 if(!Array.isArray(d.done)||!Array.isArray(d.labs)||!Array.isArray(d.dates)||!Array.isArray(d.exams))throw Error();
 const clean={...initial(),done:list(d.done,id),labs:list(d.labs,x=>typeof x==='string'&&/^[a-z0-9-]{1,40}$/i.test(x)).slice(0,30),dates:list(d.dates,x=>typeof x==='string'&&/^\\d{4}-\\d{2}-\\d{2}$/.test(x)).slice(0,3660),exams:d.exams.filter(x=>x&&[1,2,3].includes(x.grade)&&bounded(x.score,100)).slice(0,500).map(x=>({grade:x.grade,score:x.score})),answers:map(d.answers,v=>bounded(v,100)),extraPassed:map(d.extraPassed,v=>v===true),labEvidence:map(d.labEvidence,v=>v===true),lessonScenes:map(d.lessonScenes,v=>bounded(v,5)),readLessons:map(d.readLessons,v=>v===true),practiceDrafts:map(d.practiceDrafts,v=>typeof v==='string'&&v.length<=4000),notes:map(d.notes,v=>typeof v==='string'&&v.length<=4000),grade:[1,2,3].includes(d.grade)?d.grade:1,last:id(d.last)?d.last:null,learningLanguage:['ar','en','both'].includes(d.learningLanguage)?d.learningLanguage:'both',audioRate:[.75,1,1.25,1.5].includes(d.audioRate)?d.audioRate:1,xp:bounded(d.xp,1000000)?d.xp:0};
-state=clean;save();myProgress()}catch{alert('ملف تقدم غير صالح / Invalid progress file')}finally{el.value=''}}$('#search').addEventListener('input',e=>{let q=e.target.value.trim().toLowerCase();if(!q){go('home');return}current='search';nav();$('#app').innerHTML=`<h1>نتائج البحث</h1>${all.filter(l=>(l.title+' '+l.explain+' '+UNITS[l.u].title).toLowerCase().includes(q)).map(l=>`<button class="lessonrow" onclick="$('#search').value='';go('lesson',${l.id})"><span>${esc(l.title)}</span><small>Grade ${UNITS[l.u].grade}</small></button>`).join('')||'<p>لا توجد نتائج.</p>'}`});$('#theme').onclick=()=>{document.body.classList.toggle('dark');try{localStorage.setItem('ebda-theme',document.body.classList.contains('dark')?'dark':'light')}catch{}};try{if(localStorage.getItem('ebda-theme')==='dark')document.body.classList.add('dark')}catch{}go('home');
+state=clean;save();myProgress()}catch{alert('ملف تقدم غير صالح / Invalid progress file')}finally{el.value=''}}$('#search').addEventListener('input',e=>{let q=e.target.value.trim().toLowerCase();if(!q){go('home');return}current='search';nav();$('#app').innerHTML=`<h1>نتائج البحث</h1>${all.filter(l=>(l.title+' '+l.explain+' '+UNITS[l.u].title).toLowerCase().includes(q)).map(l=>`<button class="lessonrow" onclick="$('#search').value='';go('lesson',${l.id})"><span>${esc(l.title)}</span><small>Grade ${UNITS[l.u].grade}</small></button>`).join('')||'<p>لا توجد نتائج.</p>'}`});$('#theme').onclick=()=>{document.body.classList.toggle('dark');try{localStorage.setItem('ebda-theme',document.body.classList.contains('dark')?'dark':'light')}catch{}};try{if(localStorage.getItem('ebda-theme')==='dark')document.body.classList.add('dark')}catch{}
 </script><script src="labs-extra.js"></script><script>
 (function(){
 const originalGo=go,originalLesson=lesson,originalOpenRelated=openRelated,originalLab=lab;let returnId=null;
@@ -38,7 +38,7 @@ let src=document.createElement('p');src.className='source-note';src.textContent=
 let bottom=article.querySelector('.lesson-bottom');bottom.innerHTML=(i>0?'<button class="secondary" onclick="go(\'lesson\','+u.lessons[i-1].id+')">السابق</button>':'<button class="secondary" onclick="go(\'learn\','+u.grade+')">الوحدة</button>')+'<span class="tag">'+(state.done.includes(id)?'مكتمل ✓':'جلسة '+(i+1)+' / '+u.lessons.length)+'</span>'+(i+1<u.lessons.length?'<button onclick="go(\'lesson\','+u.lessons[i+1].id+')">الدرس التالي ←</button>':'<button onclick="go(\'learn\','+u.grade+')">العودة للمسار</button>');
 };
 openRelated=function(id){returnId=state.last;originalOpenRelated(id);let view=document.querySelector('#labview');if(view&&Number.isInteger(returnId)){let b=document.createElement('button');b.className='secondary';b.textContent='العودة إلى الدرس';b.onclick=()=>go('lesson',returnId);view.prepend(b)}};
-window.addEventListener('popstate',()=>{document.body.classList.remove('focus-lesson');let h=location.hash.slice(1);if(h.startsWith('lesson/'))routeFromHash();else originalGo(['home','learn','labs','exam','progress'].includes(h)?h:'home')});if(location.hash.startsWith('#lesson/'))routeFromHash();
+window.addEventListener('popstate',()=>{document.body.classList.remove('focus-lesson');let h=location.hash.slice(1);if(h.startsWith('lesson/'))routeFromHash();else originalGo(['home','learn','labs','exam','progress'].includes(h)?h:'home')});
 })();
 </script><script>
 (function(){
@@ -61,7 +61,7 @@ draft.oninput=()=>{state.practiceDrafts=state.practiceDrafts||{};state.practiceD
 block.querySelector('#hintReveal').onclick=()=>{const el=block.querySelector('#practiceSolution');el.hidden=!el.hidden};
 const recall=document.createElement('details');recall.style.marginTop='18px';recall.innerHTML='<summary>مراجعة سريعة — استرجع المفهوم من الذاكرة</summary><p dir="auto">'+esc(DETAILS[id].check)+'</p><button class="secondary" type="button">إظهار الإجابة</button><p hidden dir="auto">'+esc(DETAILS[id].answer)+'</p>';recall.querySelector('button').onclick=()=>{let p=recall.lastElementChild;p.hidden=!p.hidden};sections[0].append(recall);
 };
-if(location.hash.startsWith('#lesson/')){const id=Number(location.hash.split('/')[1]);if(all.some(l=>l.id===id))lesson(id)}
+
 })();
 </script><script>
 (function(){
@@ -72,7 +72,7 @@ const box=document.createElement('div');box.className='deep-learning';box.innerH
 const check=document.createElement('div');check.innerHTML='<hr><h3>تحقق إضافي من الفهم</h3><p class="reading">'+esc(q)+'</p><div class="extra-opts"></div><p aria-live="polite" class="extra-feedback"></p>';sections[2].append(check);const feedback=check.querySelector('.extra-feedback');shuffled([correct,w1,w2]).forEach(v=>{const b=document.createElement('button');b.className='option';b.textContent=v;b.onclick=()=>{let ok=v===correct;b.classList.add(ok?'correct':'wrong');feedback.textContent=ok?'صحيح ✓ — '+explain:'راجع الشرح وحاول مرة أخرى.';if(ok){state.extraPassed=state.extraPassed||{};state.extraPassed[id]=true;save();check.querySelectorAll('button').forEach(x=>x.disabled=true)}};check.querySelector('.extra-opts').append(b)});
 const flash=document.createElement('details');flash.innerHTML='<summary>بطاقة مراجعة: الخطأ الشائع</summary><p>'+esc(mistake)+'</p>';sections[3].append(flash);
 };
-if(location.hash.startsWith('#lesson/')){let id=Number(location.hash.split('/')[1]);if(all.some(x=>x.id===id))lesson(id)}
+
 })();
 </script><script>
 (function(){
@@ -85,7 +85,7 @@ awardLab=function(labId){previousAward(labId);let id=activeLabLesson;if(Number.i
 answerLesson=function(b,id){previousAnswer(b,id);refresh(id)};
 lesson=function(id){activeLabLesson=null;previousLesson(id);const article=document.querySelector('.lesson-main');if(!article)return;const panels=article.querySelectorAll(':scope > section');const status=document.createElement('div');status.className='notice';status.id='mastery-status';status.setAttribute('aria-live','polite');article.prepend(status);refresh(id);panels[2].addEventListener('click',()=>refresh(id));};
 myProgress=function(){previousProgress();const card=document.createElement('section');card.className='card';card.style.marginTop='16px';let count=all.filter(x=>mastered(x.id)).length;card.innerHTML='<h2>معايير التدريب الذاتي</h2><p>'+count+' / '+all.length+' جلسة استوفت الاختبارين وتجربة المعمل.</p><p class="muted">هذا مؤشر للتدريب الذاتي وليس شهادة إتقان أو درجة رسمية.</p>'+progress(count,all.length);document.querySelector('#app').append(card)};
-if(location.hash.startsWith('#lesson/')){let id=Number(location.hash.split('/')[1]);if(all.some(x=>x.id===id))lesson(id)}
+
 })();
 </script><script>
 (function(){
@@ -103,6 +103,6 @@ const recall=p.querySelector('details');if(recall)sections[2].append(recall);
 const tabs=a.querySelector('.lesson-tabs');if(tabs){tabs.children[0].textContent='الشرح والتوضيح';tabs.children[1].textContent='التجارب العملية';tabs.children[2].textContent='اختبار اختياري';}
 const mark=document.createElement('button');mark.className='secondary';mark.textContent=state.readLessons?.[id]?'تمت قراءة الشرح ✓':'أنهيت قراءة الشرح';mark.onclick=()=>{state.readLessons=state.readLessons||{};state.readLessons[id]=true;save();mark.textContent='تمت قراءة الشرح ✓';};p.append(mark);
 };
-if(location.hash.startsWith('#lesson/')){let id=Number(location.hash.split('/')[1]);if(all.some(x=>x.id===id))lesson(id)}
+
 })();
-</script><script src="bilingual-content.js"></script><script src="glossary.js"></script><script src="visual-audio.js"></script></body></html>
+</script><script src="bilingual-content.js"></script><script src="glossary.js"></script><script src="visual-audio.js"></script><script>if(!/^#lesson\/\d+$/.test(location.hash)||!all.some(x=>x.id===Number(location.hash.split('/')[1]))){const route=location.hash.slice(1);go(['home','learn','labs','exam','progress'].includes(route)?route:'home');}</script></body></html>
